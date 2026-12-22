@@ -1,0 +1,4 @@
+Employee ID,Full Name,Work Email,Department,Job Title,Start Date,Location,Manager ID,Employment Status,Benefits Plan Name,Annual Salary,SSN,Visa Status,Notes
+E001,Ada Example,ada@example.com,Engineering,Engineer,2024-03-04,Austin,E003,Active,PPO Basic,100000,900-00-0001,None,Prefers mornings
+E002,Ben Example,ben@example.com,Sales,Account Executive,2023-07-10,Seattle,E003,Active,PPO Basic,90000,900-00-0002,H-1B,
+E003,Cal Example,cal@example.com,Operations,Director,2021-01-11,Austin,,Active,HMO Plus,150000,900-00-0003,None,On call Fridays
